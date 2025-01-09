@@ -38,23 +38,7 @@ Una vez organizados ya los roles procedemos a que el **Product Owner** realice l
 
 ---
 
-# Sprint1
-
-**Objetivo del Sprint:**
-
-Tareas Seleccionadas: 
-- Diseño de Logo para la Aplicación
-- Wireframe de la App
-- Guía de Estilos
-- Componentes de la App
-- Prototipo de Aplicación Web
-- Prototipo de Aplicación Móvil
-
-**Duración del Sprint:** 23/12/2024 - 30/12/2024
-
----
-
-# Sprint 2: Configuración Inicial y Digitalización del Armario (Dividido en Issues)
+# Sprint 1: Configuración Inicial y Digitalización del Armario (Dividido en Issues)
 
 ## **Diseño del Proceso**
 
@@ -122,7 +106,7 @@ Tareas Seleccionadas:
 
 ---
 
-# Sprint 3: Organización de Prendas y Página de Inventario (Dividido en Issues)
+# Sprint 2: Organización de Prendas y Página de Inventario (Dividido en Issues)
 
 ## **Diseño del Proceso**
 
@@ -183,7 +167,7 @@ Tareas Seleccionadas:
 
 ---
 
-# Sprint 4: Generación de Atuendos y Funcionalidades Avanzadas (Dividido en Issues)
+# Sprint 3: Generación de Atuendos y Funcionalidades Avanzadas (Dividido en Issues)
 
 ## **Diseño del Proceso**
 
