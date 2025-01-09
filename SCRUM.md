@@ -10,20 +10,6 @@ Una vez organizados ya los roles procedemos a que el **Product Owner** realice l
 
 ***
 
-## Sprint1
-
-**Objetivo del Sprint:**
-
-Tareas Seleccionadas: 
-- Diseño de Logo para la Aplicación
-- Wireframe de la App
-- Guía de Estilos
-- Componentes de la App
-- Prototipo de Aplicación Web
-- Prototipo de Aplicación Móvil
-
-**Duración del Sprint:** 23/12/2024 - 30/12/2024
-
 # Planificación Refinada de Sprints (Dividido en 3) con APIs ChatGPT y Moondream2 y Diseño del Proceso
 
 ---
@@ -49,6 +35,22 @@ Tareas Seleccionadas:
 
 5. **Mantener modularidad en el código:**
     - Aislar la lógica de integración de las APIs para facilitar la depuración o actualizaciones futuras.
+
+---
+
+# Sprint1
+
+**Objetivo del Sprint:**
+
+Tareas Seleccionadas: 
+- Diseño de Logo para la Aplicación
+- Wireframe de la App
+- Guía de Estilos
+- Componentes de la App
+- Prototipo de Aplicación Web
+- Prototipo de Aplicación Móvil
+
+**Duración del Sprint:** 23/12/2024 - 30/12/2024
 
 ---
 
