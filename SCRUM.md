@@ -130,11 +130,12 @@ Una vez organizados ya los roles procedemos a que el **Product Owner** realice l
 - **Implementar filtros y opciones de búsqueda:** 4 horas.
 
 ### **Backend**
-- **Crear endpoints para obtener prendas organizadas por categorías (tipo, estilo, temporada):** 5 horas.
-- **Configurar lógica para aplicar filtros en el backend:** 4 horas.
+- **Configurar endpoints para crear, almacenar y comprobar la existencia de usuarios:** 4 horas.
+- **Proteger información sensible de la base de datos:** 3 horas.
+- **Crear endpoints para filtrar por categoria de ropa (SUPERIOR, CAMISETA,PANTALON,ZAPATOS,ACCESORIOS):** 2 horas.
 
 ### **Base de Datos**
-- **Optimizar consultas para recuperar prendas organizadas:** 3 horas.
+- **Crear estructura de usuarios y almacenamiento de sus correspondientes ropas:** 1 hora.
 
 ---
 
@@ -142,7 +143,7 @@ Una vez organizados ya los roles procedemos a que el **Product Owner** realice l
 
 ### **Generación de Descripciones**
 - **Crear un endpoint para enviar datos de prendas a ChatGPT:** 4 horas.
-- **Implementar lógica para guardar y recuperar descripciones generadas:** 3 horas.
+- **Implementar lógica para guardar y recuperar ropas:** 3 horas.
 
 ### **Edición de Descripciones**
 - **Desarrollar una interfaz para que los usuarios puedan editar o aceptar descripciones:** 4 horas.
@@ -153,17 +154,18 @@ Una vez organizados ya los roles procedemos a que el **Product Owner** realice l
 
 1. Crear wireframes para la página de inventario (2h)
 2. Crear wireframes para la interfaz de edición de prendas (2h)
-3. Diseñar mockups para la página de inventario (3h)
+3. Diseñar mockups detallados para la página de inventario (3h)
 4. Diseñar mockups para la edición de prendas (3h)
-5. Crear prototipo navegable básico (4h)
-6. Desarrollar la página de inventario con clasificación automática (6h)
-7. Implementar filtros y opciones de búsqueda en inventario (4h)
-8. Crear endpoints para obtener prendas organizadas (5h)
+5. Crear un prototipo básico que permita probar el flujo entre inventario y edición de prendas (4h)
+6. Desarrollar la página de inventario con clasificación automática de prendas (6h)
+7. Implementar filtros y opciones de búsqueda en la página de inventario (4h)
+8. Desarrollar una interfaz para edición/aceptación de descripciones generadas (4h)
 9. Configurar lógica de filtros en backend (4h)
-10. Optimizar consultas para recuperación organizada (3h)
-11. Crear endpoint para enviar datos de prendas a ChatGPT (4h)
-12. Implementar lógica para guardar y recuperar descripciones generadas (3h)
-13. Desarrollar interfaz para edición/aceptación de descripciones (4h)
+10. Configurar endpoints para crear, almacenar y comprobar la existencia de usuarios (4h)
+11. Proteger información sensible de la base de datos (3h)
+12. Crear endpoints para filtrar por categoría de ropa (2h)
+13. Crear un endpoint para enviar datos de prendas a ChatGPT (4h)
+14. Implementar lógica para guardar y recuperar descripciones generadas (3h)
 
 ---
 
