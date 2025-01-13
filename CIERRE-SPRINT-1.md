@@ -1,12 +1,15 @@
-# REUNIÓN CIERRE DE SPRINT
+Reunión de Cierre de Sprint
+📌 Situación Actual
 
-## SITUACION ACTUAL
----
+    ✅ Mockup de la aplicación para ordenador: Completado con todos los elementos clave del diseño.
+    ✅ Wireframe finalizado: Listo para ser utilizado como base en el desarrollo.
+    ✅ Guía de estilos creada: Define colores, tipografías y elementos de diseño.
+    ✅ Configuración de MongoDB Atlas: Conexión establecida con el servidor de la aplicación.
+    ✅ Endpoints desarrollados:
+        Guardar, almacenar y crear ropa en una colección.
+    ✅ Integración con Cloudinary: Fotografías almacenadas en la nube para optimizar la base de datos.
+    ✅ Página de inicio terminada: Lista para recibir usuarios con un diseño funcional y atractivo.
 
-1. Hemos terminado el mockup de la aplicación para ordenador
-2. Wireframe terminado
-3. Guia de estilos hecha
-4. Configurado MongoDB Atlas y conectado al servidor de la aplicación
-5. Hemos realizado los endpoints para guardar, almacenar, crear ropa en una coleccion
-6. Conexión con cloudify para poder guardar fotografías en la nube y no almacenarlas en la base de datos (DB)
-8. Pagina de inicio terminada
+⚠️ Dificultades Encontradas
+
+    ❌ Mesh3D para el fondo de la página: Intentamos implementar un diseño en 3D dinámico, pero no se logró finalizar debido a problemas técnicos.
