@@ -10,5 +10,13 @@ Creación de la Store:
 Tenemos que definir nuestro almacén de estados para la gestión de estados que utilizaremos después para guardar esas variables que queremos ir cambiando de estado, en un almacén podemos almacenar diferente valores, pero también tenemos la opción de crear varios almacenes para las diferentes gestiones de nuestra aplicación, nosotros lo vamos a almacenar en la carpeta `store` ya que es un almacén.
 Aquí dejo como ejemplo el utilizado para la gestión del Usuario en nuestro proyecto:
 ```javascript
+import {create} from "zustand/react.js";
 
+const useAuthStore = create((set) => ({ //Create store
+    token: null, // assign variable
+    setToken: (newToken) => set({ token: newToken}), //Function for update token
+    clearToken: (newToken) => set({ token: newToken}), //For clear token
+}))
+
+export default useAuthStore
 ```
