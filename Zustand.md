@@ -1,0 +1,14 @@
+# Cómo usar Zustand en tu proyecto
+Zustand es una **biblioteca** de manejo de estado ligera y fácil de usar, en esta creamos un almacén global para la gestión de estado de manera mucho más rápida y fácil que con `usecontext`, además de ser bastante potente. Ahora vamos a ver una explicación básica de la utilización de zustland.
+
+Inalando zustland:
+Para instalarlo simplemente instalamos su paquete con npm install:
+```
+npm install zustand
+```
+Creación de la Store:
+Tenemos que definir nuestro almacén de estados para la gestión de estados que utilizaremos después para guardar esas variables que queremos ir cambiando de estado, en un almacén podemos almacenar diferente valores, pero también tenemos la opción de crear varios almacenes para las diferentes gestiones de nuestra aplicación, nosotros lo vamos a almacenar en la carpeta `store` ya que es un almacén.
+Aquí dejo como ejemplo el utilizado para la gestión del Usuario en nuestro proyecto:
+```javascript
+
+```
