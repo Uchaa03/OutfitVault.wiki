@@ -10,7 +10,7 @@ npm install zustand
 Tenemos que definir nuestro almacén de estados para la gestión de estados que utilizaremos después para guardar esas variables que queremos ir cambiando de estado, en un almacén podemos almacenar diferente valores, pero también tenemos la opción de crear varios almacenes para las diferentes gestiones de nuestra aplicación, nosotros lo vamos a almacenar en la carpeta `store` ya que es un almacén.
 Aquí dejo como ejemplo el utilizado para la gestión del Usuario en nuestro proyecto:
 ```javascript
-import {create} from "zustand/react.js";
+import {create} from "zustand";
 
 const useAuthStore = create((set) => ({ //Create store
     token: null, // assign variable
@@ -18,23 +18,24 @@ const useAuthStore = create((set) => ({ //Create store
     clearToken: (newToken) => set({ token: newToken}), //For clear token
 }))
 
-export const setToken = useAuthStore((state) => state.setToken) //Create variable functions and export
-export const clearToken = useAuthStore((state)=> state.clearToken)
+export default useAuthStore
 ```
-Directamente he exportado las funcionalidades a usar en el componente para hacerlas inutilizables pero eso se puede hacer en el componente directamente, ya que las necesito tanto para login como registro.
 
 ### Utilización de la Store:
 Ahora utilizaremos la store creada para la gestión de estados de dicha variable, en nuestro caso el token de autentificación del usuario, para implementar la función de si esta logueado en la app o no. Simplemente tenemos que llamar a la función creada anteriormente para actualizar el token, o a la de borrar el token cuando sea necesario, os dejo un ejemplo de llamada del token:
 ```javascript
-setToken(response.data)
+import useAuthStore from "../store/authStore.jsx";
+
+export const token = () => useAuthStore((state) => state.token); //Access to token 
+export const setToken = () => useAuthStore((state) => state.setToken); //Update token
+export const clearToken = () => useAuthStore((state) => state.clearToken); //Delete token
 ```
-Le pasamos el dato y lo asignara al estado creado en el almacén.
+Tenemos que crear funciones que llamen al store y así manejar el estado, yo las he puesto en hook personalizado para poder reutilizar las funciones, también podemos ponerla directamente en un componente y funcionaria igual.
 
 ### Accedemos al estado para usarlo:
-Simplemente tenemos que llamara al state con el que actualizamos el estado para ver el actual.
+Simplemente tenemos que llamara al las funciones del creadas anteriormente con el que actualizamos el estado para ver el actual.
 ```javascript
-token = useAuthStore((state) => state.token); // Access to token
+setToken(response.data) // Set data in zustand store
 ```
-Yo lo voy a poner en el mismo sitio que las otras variables que llaman a funciones para reutilizar cuando me haga falta.
 
 Y con esto ya sabríamos gestionar estados utilizando esta librería, como podemos apreciar es bastante sencilla y útil.
