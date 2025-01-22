@@ -1,12 +1,12 @@
 # Cómo usar Zustand en tu proyecto
 Zustand es una **biblioteca** de manejo de estado ligera y fácil de usar, en esta creamos un almacén global para la gestión de estado de manera mucho más rápida y fácil que con `usecontext`, además de ser bastante potente. Ahora vamos a ver una explicación básica de la utilización de zustland.
 
-Inalando zustland:
+### Inalando zustland:
 Para instalarlo simplemente instalamos su paquete con npm install:
 ```
 npm install zustand
 ```
-Creación de la Store:
+### Creación de la Store:
 Tenemos que definir nuestro almacén de estados para la gestión de estados que utilizaremos después para guardar esas variables que queremos ir cambiando de estado, en un almacén podemos almacenar diferente valores, pero también tenemos la opción de crear varios almacenes para las diferentes gestiones de nuestra aplicación, nosotros lo vamos a almacenar en la carpeta `store` ya que es un almacén.
 Aquí dejo como ejemplo el utilizado para la gestión del Usuario en nuestro proyecto:
 ```javascript
@@ -20,3 +20,6 @@ const useAuthStore = create((set) => ({ //Create store
 
 export default useAuthStore
 ```
+
+### Utilización de la Store:
+Ahora utilizaremos la store creada para la gestión de estados de dicha variable, en nuestro caso el token de autentificación del usuario, para implementar la función de si esta logueado en la app o no. Simplemente tenemos que llamar a la función creada anteriormente para actualizar el token, o a la de borrar el token cuando sea necesario, os dejo un ejemplo de llamada del token:
