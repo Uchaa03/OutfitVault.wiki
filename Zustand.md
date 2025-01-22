@@ -24,11 +24,9 @@ export default useAuthStore
 ### Utilización de la Store:
 Ahora utilizaremos la store creada para la gestión de estados de dicha variable, en nuestro caso el token de autentificación del usuario, para implementar la función de si esta logueado en la app o no. Simplemente tenemos que llamar a la función creada anteriormente para actualizar el token, o a la de borrar el token cuando sea necesario, os dejo un ejemplo de llamada del token:
 ```javascript
-import useAuthStore from "../store/authStore.jsx";
-
-export const token = () => useAuthStore((state) => state.token); //Access to token 
-export const setToken = () => useAuthStore((state) => state.setToken); //Update token
-export const clearToken = () => useAuthStore((state) => state.clearToken); //Delete token
+const token = () => useAuthStore((state) => state.token); //Access to token 
+const setToken = () => useAuthStore((state) => state.setToken); //Update token
+const clearToken = () => useAuthStore((state) => state.clearToken); //Delete token
 ```
 Tenemos que crear funciones que llamen al store y así manejar el estado, yo las he puesto en hook personalizado para poder reutilizar las funciones, también podemos ponerla directamente en un componente y funcionaria igual.
 
