@@ -30,7 +30,7 @@ setToken(response.data)
 ```
 Le pasamos el dato y lo asignara al estado creado en el almacén.
 
-Accedemos al estado para usarlo:
+### Accedemos al estado para usarlo:
 Simplemente tenemos que llamara al state con el que actualizamos el estado para ver el actual.
 ```javascript
 token = useAuthStore((state) => state.token); // Access to token
