@@ -26,5 +26,15 @@ Directamente he exportado las funcionalidades a usar en el componente para hacer
 ### Utilización de la Store:
 Ahora utilizaremos la store creada para la gestión de estados de dicha variable, en nuestro caso el token de autentificación del usuario, para implementar la función de si esta logueado en la app o no. Simplemente tenemos que llamar a la función creada anteriormente para actualizar el token, o a la de borrar el token cuando sea necesario, os dejo un ejemplo de llamada del token:
 ```javascript
-
+setToken(response.data)
 ```
+Le pasamos el dato y lo asignara al estado creado en el almacén.
+
+Accedemos al estado para usarlo:
+Simplemente tenemos que llamara al state con el que actualizamos el estado para ver el actual.
+```javascript
+token = useAuthStore((state) => state.token); // Access to token
+```
+Yo lo voy a poner en el mismo sitio que las otras variables que llaman a funciones para reutilizar cuando me haga falta.
+
+Y con esto ya sabríamos gestionar estados utilizando esta librería, como podemos apreciar es bastante sencilla y útil.
