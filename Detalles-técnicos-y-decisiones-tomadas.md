@@ -45,8 +45,10 @@ Utilizamos la **API de Cloudinary** para subir las imágenes y obtener las URLs 
 El proyecto utiliza dos modelos de Inteligencia Artificial para generar y procesar descripciones de prendas basadas en imágenes:
 
 - **Moondream**: Este modelo genera una descripción a partir de la imagen que el usuario ha subido. La descripción generada describe la prenda y sus características (por ejemplo, tipo de ropa, color, estilo, etc.).
-  
+
 - **Gemini 1.5**: Una vez que Moondream genera la descripción, el modelo **Gemini 1.5** toma esa descripción y valida si es adecuada para ser almacenada como una prenda en la base de datos. Gemini 1.5 crea un JSON con los detalles de la prenda y la almacena en la base de datos si la descripción es válida.
+
+Originalmente ibamos a utilizar la API de OpenAI pero esta cambió recientemente a un modelo completamente de pago. Por tanto utilizamos la API de Gemini 1.5 que tiene uso gratuito.
 
 ### Flujo de Datos con IA:
 1. El usuario sube una imagen de una prenda.
